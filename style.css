@@ -1,0 +1,96 @@
+/* Songe — site vitrine. Couleurs du thème Aube de l'app. */
+@font-face { font-family: Nunito; src: url(polices/Nunito-Regular.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Nunito; src: url(polices/Nunito-SemiBold.ttf); font-weight: 600; font-display: swap; }
+@font-face { font-family: Nunito; src: url(polices/Nunito-Bold.ttf); font-weight: 700; font-display: swap; }
+@font-face { font-family: Nunito; src: url(polices/Nunito-ExtraBold.ttf); font-weight: 800; font-display: swap; }
+
+:root {
+  --prune: #3B1F4A;
+  --prune-doux: #6D5675;
+  --creme: #FCF2E4;
+  --ivoire: #FFFBF5;
+  --peche: #FFB08A;
+  --soleil: #FFE29A;
+  --ombre: rgba(196, 110, 60, .22);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: Nunito, system-ui, sans-serif; color: var(--prune);
+  background: var(--creme); line-height: 1.55; font-size: 17px;
+}
+a { color: var(--prune); }
+.contenu { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+/* Haut de page : lumière du matin */
+.aube {
+  position: relative; overflow: hidden; text-align: center;
+  background: linear-gradient(180deg, #FFEBC6 0%, #FFDDBE 55%, var(--creme) 100%);
+  padding: 56px 22px 120px;
+}
+.aube::before { /* halo du soleil levant */
+  content: ""; position: absolute; width: 520px; height: 520px; right: -120px; top: -200px;
+  background: radial-gradient(circle, rgba(255,249,236,.95) 0%, rgba(255,249,236,0) 65%);
+}
+.aube .collines { position: absolute; left: 0; right: 0; bottom: -2px; width: 100%; height: 130px; }
+.aube > * { position: relative; }
+.icone { width: 112px; height: 112px; border-radius: 28px; box-shadow: 0 14px 30px var(--ombre); }
+h1 { font-size: clamp(48px, 11vw, 76px); font-weight: 800; margin: 14px 0 0; letter-spacing: -1px; line-height: 1.05; }
+.promesse { font-size: clamp(20px, 4.6vw, 26px); font-weight: 700; color: var(--prune-doux); margin: 8px 0 0; }
+.accroche { max-width: 560px; margin: 18px auto 0; font-size: 18px; }
+
+/* Boutons « Bientôt sur » */
+.magasins { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 28px; }
+.magasin {
+  display: inline-flex; align-items: center; gap: 12px; text-align: left; text-decoration: none;
+  background: var(--prune); color: var(--ivoire); border-radius: 999px; padding: 12px 26px 12px 20px;
+  box-shadow: 0 8px 20px rgba(59,31,74,.22);
+}
+.magasin svg { width: 26px; height: 26px; flex: none; }
+.magasin small { display: block; font-size: 13px; font-weight: 600; color: var(--soleil); line-height: 1.2; }
+.magasin strong { display: block; font-size: 20px; font-weight: 800; line-height: 1.2; }
+
+section { padding: 44px 0; }
+h2 { font-size: clamp(26px, 5.4vw, 34px); font-weight: 800; margin: 0 0 14px; line-height: 1.2; }
+
+.carte {
+  background: var(--ivoire); border-radius: 26px; padding: 28px 26px;
+  box-shadow: 0 10px 30px var(--ombre);
+}
+.songe-a-vous { max-width: 720px; margin: -70px auto 0; position: relative; text-align: center; }
+.songe-a-vous p { margin: 10px 0 0; }
+
+.telephones { text-align: center; }
+.telephones img { width: 100%; max-width: 860px; height: auto; }
+
+.avantages { display: grid; grid-template-columns: 1fr; gap: 18px; }
+@media (min-width: 760px) { .avantages { grid-template-columns: repeat(3, 1fr); } }
+.avantage h3 { font-size: 20px; font-weight: 800; margin: 12px 0 6px; }
+.avantage p { margin: 0; color: var(--prune-doux); font-weight: 600; }
+.pastille {
+  width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+  background: #FFE3CC;
+}
+.pastille svg { width: 24px; height: 24px; }
+.tons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ton { font-size: 13px; font-weight: 700; border-radius: 999px; padding: 3px 10px; background: #fff; }
+.ton::before { content: "●"; margin-right: 5px; }
+.positif::before { color: #FF9F7A; } .encouragement::before { color: #E9B23C; }
+.sagesse::before { color: #6FA58F; } .humour::before { color: #9C72C4; }
+
+.promesses { text-align: center; font-weight: 700; font-size: 18px; color: var(--prune-doux); }
+.promesses span { white-space: nowrap; }
+
+.bientot { text-align: center; }
+.bientot p { max-width: 560px; margin: 10px auto 0; }
+
+footer { text-align: center; padding: 34px 22px 46px; font-size: 15px; color: var(--prune-doux); }
+footer a { color: var(--prune-doux); }
+footer .liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-bottom: 10px; }
+
+/* Pages de texte (confidentialité, conditions) */
+.page { max-width: 760px; margin: 0 auto; padding: 28px 22px 10px; }
+.page h1 { font-size: clamp(30px, 7vw, 42px); text-align: left; letter-spacing: 0; }
+.page h2 { font-size: 22px; margin: 30px 0 8px; }
+.page .retour { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; }
+.page .retour img { width: 36px; height: 36px; border-radius: 9px; }
