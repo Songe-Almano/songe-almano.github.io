@@ -94,3 +94,17 @@ footer .liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 6p
 .page h2 { font-size: 22px; margin: 30px 0 8px; }
 .page .retour { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; }
 .page .retour img { width: 36px; height: 36px; border-radius: 9px; }
+
+/* Réseaux sociaux (16 décembre 2026) */
+.suivre { text-align: center; margin: 34px 0 6px; }
+.suivre h2 { margin-bottom: 4px; }
+.suivre p { margin: 0 0 16px; color: var(--prune-doux); }
+.reseaux { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.reseau {
+  display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; font-weight: 800;
+  background: var(--ivoire); color: var(--prune); border: 2px solid var(--prune); border-radius: 999px;
+  padding: 10px 22px; box-shadow: 0 8px 20px var(--ombre);
+}
+.reseau span { font-weight: 600; color: var(--prune-doux); font-size: 15px; }
+.reseau:hover, .reseau:focus-visible { background: var(--prune); color: var(--ivoire); }
+.reseau:hover span, .reseau:focus-visible span { color: var(--soleil); }
